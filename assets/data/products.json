@@ -1,0 +1,136 @@
+[
+  {
+    "id": "p1",
+    "name": "AeroFit Running Shoes",
+    "description": "Lightweight, responsive running shoes built for everyday miles.",
+    "price": 129.99,
+    "rating": 4.8,
+    "reviews": 2431,
+    "category": "Shoes",
+    "brand": "AeroFit",
+    "sizes": ["7", "8", "9", "10", "11"],
+    "images": [
+      "https://images.unsplash.com/photo-1528701800489-20be3c5609d4",
+      "https://images.unsplash.com/photo-1519741497674-611481863552"
+    ],
+    "tags": ["featured", "sports", "men"]
+  },
+  {
+    "id": "p2",
+    "name": "Luxe Minimal Backpack",
+    "description": "Water-resistant backpack with padded laptop sleeve and hidden pockets.",
+    "price": 89.50,
+    "rating": 4.6,
+    "reviews": 1432,
+    "category": "Accessories",
+    "brand": "UrbanEdge",
+    "sizes": ["Standard"],
+    "images": [
+      "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee",
+      "https://images.unsplash.com/photo-1460353581641-37baddab0fa2"
+    ],
+    "tags": ["featured", "travel"]
+  },
+  {
+    "id": "p3",
+    "name": "Canvas Essential Tee",
+    "description": "Super-soft organic cotton tee with a relaxed fit for daily wear.",
+    "price": 39.00,
+    "rating": 4.5,
+    "reviews": 872,
+    "category": "Apparel",
+    "brand": "Canvas",
+    "sizes": ["S", "M", "L", "XL"],
+    "images": [
+      "https://images.unsplash.com/photo-1521572267360-ee0c2909d518",
+      "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab"
+    ],
+    "tags": ["new", "women"]
+  },
+  {
+    "id": "p4",
+    "name": "Nova Smartwatch",
+    "description": "AMOLED display, 7-day battery, health tracking, and voice assistant.",
+    "price": 199.00,
+    "rating": 4.7,
+    "reviews": 318,
+    "category": "Electronics",
+    "brand": "Nova",
+    "sizes": ["40mm", "44mm"],
+    "images": [
+      "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9"
+    ],
+    "tags": ["featured", "tech"]
+  },
+  {
+    "id": "p5",
+    "name": "Everyday Denim Jacket",
+    "description": "Mid-wash denim with stretch for effortless layering.",
+    "price": 109.99,
+    "rating": 4.3,
+    "reviews": 954,
+    "category": "Apparel",
+    "brand": "BlueNorth",
+    "sizes": ["S", "M", "L", "XL"],
+    "images": [
+      "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab"
+    ],
+    "tags": ["classic"]
+  },
+  {
+    "id": "p6",
+    "name": "Spectrum Wireless Earbuds",
+    "description": "Active noise cancellation with 30 hours of total playtime.",
+    "price": 149.00,
+    "rating": 4.4,
+    "reviews": 612,
+    "category": "Electronics",
+    "brand": "Spectrum",
+    "sizes": ["One Size"],
+    "images": [
+      "https://images.unsplash.com/photo-1505740420928-5e560c06d30e"
+    ],
+    "tags": ["tech", "audio"]
+  },
+  {
+    "id": "p7",
+    "name": "Cozy Living Throw",
+    "description": "Chunky knit throw blanket that elevates any living space.",
+    "price": 59.99,
+    "rating": 4.2,
+    "reviews": 487,
+    "category": "Home",
+    "brand": "Cozy Living",
+    "sizes": ["50x60 in"],
+    "images": [
+      "https://images.unsplash.com/photo-1505691938895-1758d7feb511"
+    ],
+    "tags": ["home", "gift"]
+  },
+  {
+    "id": "p8",
+    "name": "Pulse Fitness Mat",
+    "description": "Dual-layer anti-slip yoga mat with alignment guides.",
+    "price": 69.99,
+    "rating": 4.9,
+    "reviews": 126,
+    "category": "Fitness",
+    "brand": "Pulse",
+    "sizes": ["Standard"],
+    "images": [
+      "https://images.unsplash.com/photo-1549576490-b0b4831ef60a"
+    ],
+    "tags": ["fitness", "featured"]
+  }
+]
+
+
+
+
+
+
+
+
+
+
+

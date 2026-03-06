@@ -1,0 +1,21 @@
+[
+  { "id": "c1", "name": "New Arrivals", "icon": "sparkles" },
+  { "id": "c2", "name": "Shoes", "icon": "shoe" },
+  { "id": "c3", "name": "Apparel", "icon": "shirt" },
+  { "id": "c4", "name": "Accessories", "icon": "bag" },
+  { "id": "c5", "name": "Electronics", "icon": "devices" },
+  { "id": "c6", "name": "Home", "icon": "home" },
+  { "id": "c7", "name": "Fitness", "icon": "fitness" },
+  { "id": "c8", "name": "Best Sellers", "icon": "star" }
+]
+
+
+
+
+
+
+
+
+
+
+
